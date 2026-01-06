@@ -1,0 +1,76 @@
+clash-royale-site/
+├─ index.html
+├─ style.css
+└─ logo.png   (optional 512×512 CR logo)
+
+:root{
+  --gold:#ffb800;
+  --blue:#1e3a8a;
+  --dark:#0f172a;
+  --light:#f7f7f7;
+}
+*{
+  box-sizing:border-box;
+  margin:0;
+  font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+}
+body{
+  background:var(--dark);
+  color:var(--light);
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
+  align-items:center;
+  text-align:center;
+  padding:2rem 1rem;
+}
+header{
+  margin-bottom:2rem;
+}
+#logo{
+  width:120px;
+  height:120px;
+  object-fit:contain;
+}
+h1{
+  font-size:2rem;
+  margin:.5rem 0 .25rem;
+}
+p{
+  opacity:.8;
+}
+main{
+  display:grid;
+  gap:1.25rem;
+  width:100%;
+  max-width:420px;
+}
+.card{
+  background:var(--blue);
+  border-radius:12px;
+  padding:1.25rem 1rem;
+  color:#fff;
+  text-decoration:none;
+  transition:transform .15s,background .15s;
+  display:flex;
+  flex-direction:column;
+  gap:.25rem;
+}
+.card strong{
+  font-size:1.2rem;
+}
+.card span{
+  font-size:.9rem;
+  opacity:.85;
+}
+.card:hover{
+  transform:translateY(-3px);
+  background:#2563eb;
+}
+footer{
+  margin-top:auto;
+  padding-top:2rem;
+  font-size:.75rem;
+  opacity:.6;
+}
+
